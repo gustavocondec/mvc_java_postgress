@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${title}">Empleado</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<header>
+    <h1 th:text="${title}">Empleado</h1>
+    <a th:href="@{/employees}" class="button">Volver al listado</a>
+</header>
+
+<section>
+    <form th:object="${employee}"
+          th:action="${employee.id} == null ? @{/employees} : @{/employees/{id}(id=${employee.id})}"
+          method="post">
+        <label for="firstName">Nombre</label>
+        <input id="firstName" type="text" th:field="*{firstName}" placeholder="Nombre" required>
+        <div class="error-field" th:if="${#fields.hasErrors('firstName')}" th:errors="*{firstName}"></div>
+
+        <label for="lastName">Apellido</label>
+        <input id="lastName" type="text" th:field="*{lastName}" placeholder="Apellido" required>
+        <div class="error-field" th:if="${#fields.hasErrors('lastName')}" th:errors="*{lastName}"></div>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" th:field="*{email}" placeholder="email@empresa.com" required>
+        <div class="error-field" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+
+        <label for="position">Cargo</label>
+        <input id="position" type="text" th:field="*{position}" placeholder="Cargo" required>
+        <div class="error-field" th:if="${#fields.hasErrors('position')}" th:errors="*{position}"></div>
+
+        <label for="salary">Salario</label>
+        <input id="salary" type="number" th:field="*{salary}" step="0.01" min="0">
+        <div class="error-field" th:if="${#fields.hasErrors('salary')}" th:errors="*{salary}"></div>
+
+        <label for="hireDate">Fecha de contratación</label>
+        <input id="hireDate" type="date" th:field="*{hireDate}" required>
+        <div class="error-field" th:if="${#fields.hasErrors('hireDate')}" th:errors="*{hireDate}"></div>
+
+        <div class="form-actions">
+            <button type="submit" th:text="${submitLabel}">Guardar</button>
+            <a th:href="@{/employees}" class="button">Cancelar</a>
+        </div>
+    </form>
+</section>
+</body>
+</html>

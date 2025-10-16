@@ -1,0 +1,149 @@
+:root {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #1f2933;
+    background-color: #f5f7fa;
+}
+
+body {
+    margin: 0;
+    padding: 2rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    margin: 0;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    background-color: #2563eb;
+    color: #fff;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.button:hover {
+    background-color: #1d4ed8;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 10px 18px rgba(15, 23, 42, 0.1);
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background: #eef2ff;
+    font-weight: 700;
+    color: #312e81;
+}
+
+tr:hover td {
+    background-color: #f9fafb;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.actions form {
+    margin: 0;
+}
+
+.actions button {
+    padding: 0.4rem 0.7rem;
+    background-color: #dc2626;
+    color: #fff;
+    border: none;
+    border-radius: 0.375rem;
+    cursor: pointer;
+}
+
+.actions a {
+    padding: 0.4rem 0.7rem;
+    background-color: #16a34a;
+    color: #fff;
+    border-radius: 0.375rem;
+    text-decoration: none;
+}
+
+.actions button:hover {
+    background-color: #b91c1c;
+}
+
+.actions a:hover {
+    background-color: #15803d;
+}
+
+.alert {
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.375rem;
+}
+
+.alert.success {
+    background: #dcfce7;
+    color: #14532d;
+}
+
+.alert.error {
+    background: #fee2e2;
+    color: #7f1d1d;
+}
+
+.empty {
+    text-align: center;
+    font-style: italic;
+    color: #6b7280;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 0.375rem;
+    border: 1px solid #cbd5f5;
+    font-size: 1rem;
+}
+
+form .form-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+form .form-actions button {
+    background-color: #2563eb;
+}
+
+form .form-actions a {
+    background-color: #6b7280;
+}
+
+.error-field {
+    color: #b91c1c;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
